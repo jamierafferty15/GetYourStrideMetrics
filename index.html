@@ -9,13 +9,11 @@
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>
-        Running Pace Calculator &amp; Race Planner | GetYourStrideMetrics
-    </title>
+    <title>GetYourStrideMetrics</title>
 
     <meta
         name="description"
-        content="Calculate running pace, speed, race predictions, training paces and race-day splits. Plan 5K, 10K, half marathon and marathon goals with GetYourStrideMetrics."
+        content="Running pace, race prediction & pacing planner. Analyse a run, compare equivalent race times and plan your next goal."
     >
 
     <link
@@ -24,36 +22,18 @@
     >
 
     <meta
-        name="robots"
-        content="index, follow"
-    >
-
-    <meta
-        name="theme-color"
-        content="#9BC53D"
-    >
-
-
-    <!-- OPEN GRAPH -->
-
-    <meta
         property="og:type"
         content="website"
     >
 
     <meta
-        property="og:site_name"
+        property="og:title"
         content="GetYourStrideMetrics"
     >
 
     <meta
-        property="og:title"
-        content="Running Pace Calculator &amp; Race Planner | GetYourStrideMetrics"
-    >
-
-    <meta
         property="og:description"
-        content="Calculate running pace, speed, race predictions, training paces and race-day splits. Plan 5K, 10K, half marathon and marathon goals."
+        content="Running pace, race prediction & pacing planner. Analyse a run, compare equivalent race times and plan your next goal."
     >
 
     <meta
@@ -61,26 +41,45 @@
         content="https://getyourstridemetrics.com/"
     >
 
+    <meta
+        property="og:image"
+        content="https://getyourstridemetrics.com/social-preview.png"
+    >
 
-    <!-- TWITTER / X -->
+    <meta
+        property="og:image:width"
+        content="1200"
+    >
+
+    <meta
+        property="og:image:height"
+        content="630"
+    >
+
+    <meta
+        property="og:image:alt"
+        content="GetYourStrideMetrics running pace, race prediction and pacing planner"
+    >
 
     <meta
         name="twitter:card"
-        content="summary"
+        content="summary_large_image"
     >
 
     <meta
         name="twitter:title"
-        content="Running Pace Calculator &amp; Race Planner | GetYourStrideMetrics"
+        content="GetYourStrideMetrics"
     >
 
     <meta
         name="twitter:description"
-        content="Calculate running pace, speed, race predictions, training paces and race-day splits."
+        content="Running pace, race prediction & pacing planner. Analyse a run, compare equivalent race times and plan your next goal."
     >
 
-
-    <!-- ICONS / WEB APP -->
+    <meta
+        name="twitter:image"
+        content="https://getyourstridemetrics.com/social-preview.png"
+    >
 
     <link
         rel="icon"
@@ -98,6 +97,16 @@
         href="manifest.webmanifest"
     >
 
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <meta
+        name="theme-color"
+        content="#9BC53D"
+    >
+
     <meta
         name="apple-mobile-web-app-capable"
         content="yes"
@@ -112,35 +121,6 @@
         name="apple-mobile-web-app-title"
         content="GetYourStrideMetrics"
     >
-
-
-    <!-- STRUCTURED DATA -->
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "GetYourStrideMetrics",
-        "url": "https://getyourstridemetrics.com/",
-        "applicationCategory": "SportsApplication",
-        "operatingSystem": "Web",
-        "description": "A running pace calculator and race planner for calculating pace, speed, race predictions, training paces and race-day splits.",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "GBP"
-        }
-    }
-    </script>
-
-
-    <!-- STYLES -->
-
-    <link
-        rel="stylesheet"
-        href="style.css?v=1.0.0"
-    >
-
 </head>
 
 
@@ -476,149 +456,37 @@
             </h2>
 
 
-            <div class="table-wrapper">
+            <div class="data-table">
 
-                <table class="data-table">
+                <div class="data-row table-header">
+                    <span>Distance</span>
+                    <span class="time-value">Time</span>
+                    <span class="pace-value">Pace</span>
+                </div>
 
-                    <caption class="sr-only">
-                        Same-pace equivalent race times
-                    </caption>
+                <div class="data-row">
+                    <span class="distance-name">5K</span>
+                    <span class="time-value" id="same5k">--</span>
+                    <span class="pace-value" id="samePace5k">--</span>
+                </div>
 
-                    <thead>
+                <div class="data-row">
+                    <span class="distance-name">10K</span>
+                    <span class="time-value" id="same10k">--</span>
+                    <span class="pace-value" id="samePace10k">--</span>
+                </div>
 
-                        <tr class="table-header">
+                <div class="data-row">
+                    <span class="distance-name">Half marathon</span>
+                    <span class="time-value" id="sameHalf">--</span>
+                    <span class="pace-value" id="samePaceHalf">--</span>
+                </div>
 
-                            <th scope="col">
-                                Distance
-                            </th>
-
-                            <th
-                                scope="col"
-                                class="time-value"
-                            >
-                                Time
-                            </th>
-
-                            <th
-                                scope="col"
-                                class="pace-value"
-                            >
-                                Pace
-                            </th>
-
-                        </tr>
-
-                    </thead>
-
-
-                    <tbody>
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                5K
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="same5k"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="samePace5k"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                10K
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="same10k"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="samePace10k"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                Half marathon
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="sameHalf"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="samePaceHalf"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                Marathon
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="sameMarathon"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="samePaceMarathon"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-                    </tbody>
-
-                </table>
+                <div class="data-row">
+                    <span class="distance-name">Marathon</span>
+                    <span class="time-value" id="sameMarathon">--</span>
+                    <span class="pace-value" id="samePaceMarathon">--</span>
+                </div>
 
             </div>
 
@@ -647,149 +515,37 @@
             </div>
 
 
-            <div class="table-wrapper">
+            <div class="data-table">
 
-                <table class="data-table">
+                <div class="data-row table-header">
+                    <span>Distance</span>
+                    <span class="time-value">Prediction</span>
+                    <span class="pace-value">Avg pace</span>
+                </div>
 
-                    <caption class="sr-only">
-                        Predicted race times
-                    </caption>
+                <div class="data-row">
+                    <span class="distance-name">5K</span>
+                    <span class="time-value" id="predicted5k">--</span>
+                    <span class="pace-value" id="predictedPace5k">--</span>
+                </div>
 
-                    <thead>
+                <div class="data-row">
+                    <span class="distance-name">10K</span>
+                    <span class="time-value" id="predicted10k">--</span>
+                    <span class="pace-value" id="predictedPace10k">--</span>
+                </div>
 
-                        <tr class="table-header">
+                <div class="data-row">
+                    <span class="distance-name">Half marathon</span>
+                    <span class="time-value" id="predictedHalf">--</span>
+                    <span class="pace-value" id="predictedPaceHalf">--</span>
+                </div>
 
-                            <th scope="col">
-                                Distance
-                            </th>
-
-                            <th
-                                scope="col"
-                                class="time-value"
-                            >
-                                Prediction
-                            </th>
-
-                            <th
-                                scope="col"
-                                class="pace-value"
-                            >
-                                Avg pace
-                            </th>
-
-                        </tr>
-
-                    </thead>
-
-
-                    <tbody>
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                5K
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="predicted5k"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="predictedPace5k"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                10K
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="predicted10k"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="predictedPace10k"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                Half marathon
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="predictedHalf"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="predictedPaceHalf"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-
-                        <tr>
-
-                            <th
-                                scope="row"
-                                class="distance-name"
-                            >
-                                Marathon
-                            </th>
-
-                            <td
-                                class="time-value"
-                                id="predictedMarathon"
-                            >
-                                --
-                            </td>
-
-                            <td
-                                class="pace-value"
-                                id="predictedPaceMarathon"
-                            >
-                                --
-                            </td>
-
-                        </tr>
-
-                    </tbody>
-
-                </table>
+                <div class="data-row">
+                    <span class="distance-name">Marathon</span>
+                    <span class="time-value" id="predictedMarathon">--</span>
+                    <span class="pace-value" id="predictedPaceMarathon">--</span>
+                </div>
 
             </div>
 
@@ -822,110 +578,31 @@
             <div class="training-grid">
 
                 <div class="training-card">
-
-                    <div class="training-title">
-                        Easy
-                    </div>
-
-                    <div class="training-purpose">
-                        Comfortable aerobic running
-                    </div>
-
-                    <div
-                        class="training-pace"
-                        id="easyPace"
-                    >
-                        --
-                    </div>
-
-                    <div
-                        class="training-mile"
-                        id="easyPaceMile"
-                    >
-                        --
-                    </div>
-
+                    <div class="training-title">Easy</div>
+                    <div class="training-purpose">Comfortable aerobic running</div>
+                    <div class="training-pace" id="easyPace">--</div>
+                    <div class="training-mile" id="easyPaceMile">--</div>
                 </div>
 
-
                 <div class="training-card">
-
-                    <div class="training-title">
-                        Steady
-                    </div>
-
-                    <div class="training-purpose">
-                        Controlled sustained running
-                    </div>
-
-                    <div
-                        class="training-pace"
-                        id="steadyPace"
-                    >
-                        --
-                    </div>
-
-                    <div
-                        class="training-mile"
-                        id="steadyPaceMile"
-                    >
-                        --
-                    </div>
-
+                    <div class="training-title">Steady</div>
+                    <div class="training-purpose">Controlled sustained running</div>
+                    <div class="training-pace" id="steadyPace">--</div>
+                    <div class="training-mile" id="steadyPaceMile">--</div>
                 </div>
 
-
                 <div class="training-card">
-
-                    <div class="training-title">
-                        Tempo / threshold
-                    </div>
-
-                    <div class="training-purpose">
-                        Strong but controlled effort
-                    </div>
-
-                    <div
-                        class="training-pace"
-                        id="tempoPace"
-                    >
-                        --
-                    </div>
-
-                    <div
-                        class="training-mile"
-                        id="tempoPaceMile"
-                    >
-                        --
-                    </div>
-
+                    <div class="training-title">Tempo / threshold</div>
+                    <div class="training-purpose">Strong but controlled effort</div>
+                    <div class="training-pace" id="tempoPace">--</div>
+                    <div class="training-mile" id="tempoPaceMile">--</div>
                 </div>
 
-
                 <div class="training-card">
-
-                    <div class="training-title">
-                        Intervals
-                    </div>
-
-                    <div class="training-purpose">
-                        Shorter faster repetitions
-                    </div>
-
-                    <div
-                        class="training-pace"
-                        id="intervalPace"
-                    >
-                        --
-                    </div>
-
-                    <div
-                        class="training-mile"
-                        id="intervalPaceMile"
-                    >
-                        --
-                    </div>
-
+                    <div class="training-title">Intervals</div>
+                    <div class="training-purpose">Shorter faster repetitions</div>
+                    <div class="training-pace" id="intervalPace">--</div>
+                    <div class="training-mile" id="intervalPaceMile">--</div>
                 </div>
 
             </div>
@@ -949,7 +626,6 @@
                     using your device's share menu.
                 </p>
 
-
                 <div class="share-actions">
 
                     <button
@@ -969,7 +645,6 @@
                     </button>
 
                 </div>
-
 
                 <div
                     id="runActionMessage"
@@ -1234,66 +909,23 @@
             <div class="target-results">
 
                 <div class="target-card">
-
-                    <div class="target-label">
-                        Required pace / km
-                    </div>
-
-                    <div
-                        class="target-value"
-                        id="targetPaceKm"
-                    >
-                        --
-                    </div>
-
+                    <div class="target-label">Required pace / km</div>
+                    <div class="target-value" id="targetPaceKm">--</div>
                 </div>
 
-
                 <div class="target-card">
-
-                    <div class="target-label">
-                        Required pace / mile
-                    </div>
-
-                    <div
-                        class="target-value"
-                        id="targetPaceMile"
-                    >
-                        --
-                    </div>
-
+                    <div class="target-label">Required pace / mile</div>
+                    <div class="target-value" id="targetPaceMile">--</div>
                 </div>
 
-
                 <div class="target-card">
-
-                    <div class="target-label">
-                        Average speed
-                    </div>
-
-                    <div
-                        class="target-value"
-                        id="targetKmh"
-                    >
-                        --
-                    </div>
-
+                    <div class="target-label">Average speed</div>
+                    <div class="target-value" id="targetKmh">--</div>
                 </div>
 
-
                 <div class="target-card">
-
-                    <div class="target-label">
-                        Average speed
-                    </div>
-
-                    <div
-                        class="target-value"
-                        id="targetMph"
-                    >
-                        --
-                    </div>
-
+                    <div class="target-label">Average speed</div>
+                    <div class="target-value" id="targetMph">--</div>
                 </div>
 
             </div>
@@ -1346,7 +978,6 @@
                         data-strategy="even"
                         aria-pressed="true"
                     >
-
                         <span class="strategy-button-title">
                             Even pace
                         </span>
@@ -1354,7 +985,6 @@
                         <span class="strategy-button-description">
                             Hold the same pace throughout
                         </span>
-
                     </button>
 
 
@@ -1365,7 +995,6 @@
                         data-strategy="negative"
                         aria-pressed="false"
                     >
-
                         <span class="strategy-button-title">
                             Slight negative split
                         </span>
@@ -1373,7 +1002,6 @@
                         <span class="strategy-button-description">
                             Controlled start, stronger finish
                         </span>
-
                     </button>
 
                 </div>
@@ -1474,7 +1102,7 @@
             </div>
 
 
-            <!-- RACE SPLITS -->
+            <!-- SPLITS -->
 
             <div class="split-section">
 
@@ -1517,40 +1145,17 @@
                 ></div>
 
 
-                <div class="table-wrapper">
+                <div
+                    id="splitTable"
+                    class="split-table"
+                >
 
-                    <table
-                        id="splitTable"
-                        class="split-table"
-                    >
+                    <div class="split-row header">
+                        <span>Checkpoint</span>
+                        <span class="split-time">Cumulative time</span>
+                    </div>
 
-                        <caption class="sr-only">
-                            Race pacing checkpoints and cumulative times
-                        </caption>
-
-                        <thead>
-
-                            <tr>
-
-                                <th scope="col">
-                                    Checkpoint
-                                </th>
-
-                                <th
-                                    scope="col"
-                                    class="split-time"
-                                >
-                                    Cumulative time
-                                </th>
-
-                            </tr>
-
-                        </thead>
-
-
-                        <tbody id="splitRows"></tbody>
-
-                    </table>
+                    <div id="splitRows"></div>
 
                 </div>
 
@@ -1608,216 +1213,7 @@
         </section>
 
 
-        <!-- HOW IT WORKS -->
-
-        <section
-            id="how-it-works"
-            class="main-panel how-panel"
-        >
-
-            <div class="panel-header">
-
-                <div class="panel-kicker how-kicker">
-                    Behind the numbers
-                </div>
-
-                <h2 class="panel-title">
-                    How the calculations work
-                </h2>
-
-                <p class="panel-description">
-                    GetYourStrideMetrics uses straightforward running
-                    calculations and established performance-estimation
-                    methods. The results are useful guides rather than
-                    guarantees of future performance.
-                </p>
-
-            </div>
-
-
-            <div class="how-list">
-
-                <details class="how-item">
-
-                    <summary>
-                        Pace and speed
-                    </summary>
-
-                    <div class="how-content">
-
-                        <p>
-                            Pace is calculated by dividing your total
-                            running time by the distance covered.
-                        </p>
-
-                        <p>
-                            The result is shown in both minutes per
-                            kilometre and minutes per mile. Speed is
-                            calculated from the same distance and time
-                            and displayed in both km/h and mph.
-                        </p>
-
-                    </div>
-
-                </details>
-
-
-                <details class="how-item">
-
-                    <summary>
-                        Same-pace equivalents
-                    </summary>
-
-                    <div class="how-content">
-
-                        <p>
-                            Same-pace equivalents simply apply your
-                            calculated pace to another race distance.
-                        </p>
-
-                        <p>
-                            For example, if you ran at exactly the same
-                            pace for a half marathon as you did for a
-                            10K, this section shows the resulting finish
-                            time.
-                        </p>
-
-                        <p>
-                            These are mathematical equivalents rather
-                            than predictions because they do not allow
-                            for the increasing difficulty of maintaining
-                            pace over longer distances.
-                        </p>
-
-                    </div>
-
-                </details>
-
-
-                <details class="how-item">
-
-                    <summary>
-                        Predicted race times
-                    </summary>
-
-                    <div class="how-content">
-
-                        <p>
-                            Race predictions use the Riegel formula,
-                            a commonly used method for estimating
-                            performance over a different running distance.
-                        </p>
-
-                        <div class="formula-box">
-                            T₂ = T₁ × (D₂ ÷ D₁)<sup>1.06</sup>
-                        </div>
-
-                        <p>
-                            T₁ is your known finish time, D₁ is the
-                            distance you completed, D₂ is the target
-                            distance and T₂ is the estimated finish time.
-                        </p>
-
-                        <p>
-                            GetYourStrideMetrics currently uses an
-                            exponent of 1.06. This allows predicted pace
-                            to slow gradually as race distance increases.
-                        </p>
-
-                        <p>
-                            Predictions remain estimates. Your training,
-                            endurance, course profile, weather, fatigue
-                            and race conditions can all affect the result.
-                        </p>
-
-                    </div>
-
-                </details>
-
-
-                <details class="how-item">
-
-                    <summary>
-                        Suggested training paces
-                    </summary>
-
-                    <div class="how-content">
-
-                        <p>
-                            Training ranges are derived from your
-                            estimated current 5K and 10K performance.
-                        </p>
-
-                        <p>
-                            Easy, steady and tempo ranges are based on
-                            offsets from estimated 10K pace, while the
-                            interval range is centred around estimated
-                            5K pace.
-                        </p>
-
-                        <p>
-                            These ranges are intentionally broad and are
-                            intended as general guidance rather than a
-                            personalised training prescription.
-                        </p>
-
-                    </div>
-
-                </details>
-
-
-                <details class="how-item">
-
-                    <summary>
-                        Race pacing strategy
-                    </summary>
-
-                    <div class="how-content">
-
-                        <p>
-                            Even pace applies the same target pace across
-                            the whole race.
-                        </p>
-
-                        <p>
-                            The slight negative-split option divides the
-                            race into three phases:
-                        </p>
-
-                        <ul>
-
-                            <li>
-                                first 20% at approximately 3% slower than
-                                average target pace
-                            </li>
-
-                            <li>
-                                middle 60% at average target pace
-                            </li>
-
-                            <li>
-                                final 20% at approximately 3% faster than
-                                average target pace
-                            </li>
-
-                        </ul>
-
-                        <p>
-                            The finishing pace is calculated so that the
-                            weighted phases still add up to exactly the
-                            requested target finish time.
-                        </p>
-
-                    </div>
-
-                </details>
-
-            </div>
-
-        </section>
-
-
-        <footer class="footer">
+        <div class="footer">
 
             <div class="footer-brand">
                 GetYourStrideMetrics
@@ -1828,29 +1224,15 @@
             </div>
 
             <div class="version">
-                v1.0.0
+                v0.9.0
             </div>
 
-        </footer>
+        </div>
 
     </div>
 
 
-    <!-- CLOUDFLARE WEB ANALYTICS -->
-
-    <script
-        type="module"
-        src="https://static.cloudflareinsights.com/beacon.min.js"
-        data-cf-beacon='{"token": "eb2c38a35c1645bd8edbab98481e45ce"}'
-    ></script>
-
-    <!-- END CLOUDFLARE WEB ANALYTICS -->
-
-
-    <!-- APPLICATION JAVASCRIPT -->
-
-    <script src="script.js?v=1.0.0"></script>
-
+    <script src="script.js"></script>
 
 </body>
 
