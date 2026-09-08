@@ -9,11 +9,13 @@
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>GetYourStrideMetrics</title>
+    <title>
+        Running Pace Calculator &amp; Race Planner | GetYourStrideMetrics
+    </title>
 
     <meta
         name="description"
-        content="Running pace, race prediction & pacing planner. Analyse a run, compare equivalent race times and plan your next goal."
+        content="Calculate running pace, speed, race predictions, training paces and race-day splits. Plan 5K, 10K, half marathon and marathon goals with GetYourStrideMetrics."
     >
 
     <link
@@ -22,64 +24,28 @@
     >
 
     <meta
-        property="og:type"
-        content="website"
+        name="robots"
+        content="index, follow"
     >
 
-    <meta
-        property="og:title"
-        content="GetYourStrideMetrics"
-    >
+    <!-- OPEN GRAPH -->
 
-    <meta
-        property="og:description"
-        content="Running pace, race prediction & pacing planner. Analyse a run, compare equivalent race times and plan your next goal."
-    >
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GetYourStrideMetrics">
+    <meta property="og:title" content="Running Pace Calculator &amp; Race Planner | GetYourStrideMetrics">
+    <meta property="og:description" content="Calculate running pace, speed, race predictions, training paces and race-day splits. Plan 5K, 10K, half marathon and marathon goals.">
+    <meta property="og:url" content="https://getyourstridemetrics.com/">
+    <meta property="og:image" content="https://getyourstridemetrics.com/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="GetYourStrideMetrics running pace, race prediction and pacing planner">
 
-    <meta
-        property="og:url"
-        content="https://getyourstridemetrics.com/"
-    >
+    <!-- TWITTER / X -->
 
-    <meta
-        property="og:image"
-        content="https://getyourstridemetrics.com/social-preview.png"
-    >
-
-    <meta
-        property="og:image:width"
-        content="1200"
-    >
-
-    <meta
-        property="og:image:height"
-        content="630"
-    >
-
-    <meta
-        property="og:image:alt"
-        content="GetYourStrideMetrics running pace, race prediction and pacing planner"
-    >
-
-    <meta
-        name="twitter:card"
-        content="summary_large_image"
-    >
-
-    <meta
-        name="twitter:title"
-        content="GetYourStrideMetrics"
-    >
-
-    <meta
-        name="twitter:description"
-        content="Running pace, race prediction & pacing planner. Analyse a run, compare equivalent race times and plan your next goal."
-    >
-
-    <meta
-        name="twitter:image"
-        content="https://getyourstridemetrics.com/social-preview.png"
-    >
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Running Pace Calculator &amp; Race Planner | GetYourStrideMetrics">
+    <meta name="twitter:description" content="Calculate running pace, speed, race predictions, training paces and race-day splits.">
+    <meta name="twitter:image" content="https://getyourstridemetrics.com/social-preview.png">
 
     <link
         rel="icon"
@@ -99,7 +65,7 @@
 
     <link
         rel="stylesheet"
-        href="style.css"
+        href="style.css?v=1.0.0-fix1"
     >
 
     <meta
@@ -456,37 +422,49 @@
             </h2>
 
 
-            <div class="data-table">
+            <div class="table-wrapper">
 
-                <div class="data-row table-header">
-                    <span>Distance</span>
-                    <span class="time-value">Time</span>
-                    <span class="pace-value">Pace</span>
-                </div>
+                <table class="data-table">
 
-                <div class="data-row">
-                    <span class="distance-name">5K</span>
-                    <span class="time-value" id="same5k">--</span>
-                    <span class="pace-value" id="samePace5k">--</span>
-                </div>
+                    <caption class="sr-only">
+                        Same-pace equivalent race times
+                    </caption>
 
-                <div class="data-row">
-                    <span class="distance-name">10K</span>
-                    <span class="time-value" id="same10k">--</span>
-                    <span class="pace-value" id="samePace10k">--</span>
-                </div>
+                    <thead>
+                        <tr class="table-header">
+                            <th scope="col">Distance</th>
+                            <th scope="col" class="time-value">Time</th>
+                            <th scope="col" class="pace-value">Pace</th>
+                        </tr>
+                    </thead>
 
-                <div class="data-row">
-                    <span class="distance-name">Half marathon</span>
-                    <span class="time-value" id="sameHalf">--</span>
-                    <span class="pace-value" id="samePaceHalf">--</span>
-                </div>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="distance-name">5K</th>
+                            <td class="time-value" id="same5k">--</td>
+                            <td class="pace-value" id="samePace5k">--</td>
+                        </tr>
 
-                <div class="data-row">
-                    <span class="distance-name">Marathon</span>
-                    <span class="time-value" id="sameMarathon">--</span>
-                    <span class="pace-value" id="samePaceMarathon">--</span>
-                </div>
+                        <tr>
+                            <th scope="row" class="distance-name">10K</th>
+                            <td class="time-value" id="same10k">--</td>
+                            <td class="pace-value" id="samePace10k">--</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row" class="distance-name">Half marathon</th>
+                            <td class="time-value" id="sameHalf">--</td>
+                            <td class="pace-value" id="samePaceHalf">--</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row" class="distance-name">Marathon</th>
+                            <td class="time-value" id="sameMarathon">--</td>
+                            <td class="pace-value" id="samePaceMarathon">--</td>
+                        </tr>
+                    </tbody>
+
+                </table>
 
             </div>
 
@@ -515,37 +493,49 @@
             </div>
 
 
-            <div class="data-table">
+            <div class="table-wrapper">
 
-                <div class="data-row table-header">
-                    <span>Distance</span>
-                    <span class="time-value">Prediction</span>
-                    <span class="pace-value">Avg pace</span>
-                </div>
+                <table class="data-table">
 
-                <div class="data-row">
-                    <span class="distance-name">5K</span>
-                    <span class="time-value" id="predicted5k">--</span>
-                    <span class="pace-value" id="predictedPace5k">--</span>
-                </div>
+                    <caption class="sr-only">
+                        Predicted race times
+                    </caption>
 
-                <div class="data-row">
-                    <span class="distance-name">10K</span>
-                    <span class="time-value" id="predicted10k">--</span>
-                    <span class="pace-value" id="predictedPace10k">--</span>
-                </div>
+                    <thead>
+                        <tr class="table-header">
+                            <th scope="col">Distance</th>
+                            <th scope="col" class="time-value">Prediction</th>
+                            <th scope="col" class="pace-value">Avg pace</th>
+                        </tr>
+                    </thead>
 
-                <div class="data-row">
-                    <span class="distance-name">Half marathon</span>
-                    <span class="time-value" id="predictedHalf">--</span>
-                    <span class="pace-value" id="predictedPaceHalf">--</span>
-                </div>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="distance-name">5K</th>
+                            <td class="time-value" id="predicted5k">--</td>
+                            <td class="pace-value" id="predictedPace5k">--</td>
+                        </tr>
 
-                <div class="data-row">
-                    <span class="distance-name">Marathon</span>
-                    <span class="time-value" id="predictedMarathon">--</span>
-                    <span class="pace-value" id="predictedPaceMarathon">--</span>
-                </div>
+                        <tr>
+                            <th scope="row" class="distance-name">10K</th>
+                            <td class="time-value" id="predicted10k">--</td>
+                            <td class="pace-value" id="predictedPace10k">--</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row" class="distance-name">Half marathon</th>
+                            <td class="time-value" id="predictedHalf">--</td>
+                            <td class="pace-value" id="predictedPaceHalf">--</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row" class="distance-name">Marathon</th>
+                            <td class="time-value" id="predictedMarathon">--</td>
+                            <td class="pace-value" id="predictedPaceMarathon">--</td>
+                        </tr>
+                    </tbody>
+
+                </table>
 
             </div>
 
@@ -1145,17 +1135,29 @@
                 ></div>
 
 
-                <div
-                    id="splitTable"
-                    class="split-table"
-                >
+                <div class="table-wrapper">
 
-                    <div class="split-row header">
-                        <span>Checkpoint</span>
-                        <span class="split-time">Cumulative time</span>
-                    </div>
+                    <table
+                        id="splitTable"
+                        class="split-table"
+                    >
 
-                    <div id="splitRows"></div>
+                        <caption class="sr-only">
+                            Race pacing checkpoints and cumulative times
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Checkpoint</th>
+                                <th scope="col" class="split-time">
+                                    Cumulative time
+                                </th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="splitRows"></tbody>
+
+                    </table>
 
                 </div>
 
@@ -1213,7 +1215,7 @@
         </section>
 
 
-        <div class="footer">
+        <footer class="footer">
 
             <div class="footer-brand">
                 GetYourStrideMetrics
@@ -1224,15 +1226,28 @@
             </div>
 
             <div class="version">
-                v0.9.0
+                v1.0.0
             </div>
 
-        </div>
+        </footer>
 
     </div>
 
 
-    <script src="script.js"></script>
+    <!-- CLOUDFLARE WEB ANALYTICS -->
+
+    <script
+        type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon='{"token": "eb2c38a35c1645bd8edbab98481e45ce"}'
+    ></script>
+
+    <!-- END CLOUDFLARE WEB ANALYTICS -->
+
+
+    <!-- APPLICATION JAVASCRIPT -->
+
+    <script src="script.js?v=1.0.0-fix1"></script>
 
 </body>
 
