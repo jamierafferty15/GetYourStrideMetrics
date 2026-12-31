@@ -15,7 +15,7 @@
 
     <meta
         name="description"
-        content="Calculate running pace, speed, race predictions, training paces and race-day splits. Plan 5K, 10K, half marathon and marathon goals with GetYourStrideMetrics."
+        content="Free running pace calculator: convert min/km, min/mile, km/h and mph, predict race times and plan splits for 5K, 10K, half marathon or marathon."
     >
 
     <link
@@ -65,7 +65,7 @@
 
     <link
         rel="stylesheet"
-        href="style.css?v=1.0.0-fix1"
+        href="style.css?v=1.1.0"
     >
 
     <meta
@@ -87,6 +87,25 @@
         name="apple-mobile-web-app-title"
         content="GetYourStrideMetrics"
     >
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "GetYourStrideMetrics",
+    "url": "https://getyourstridemetrics.com/",
+    "description": "Free running pace calculator and race planner for kilometres and miles. Calculate pace, speed, race time estimates and pacing splits.",
+    "applicationCategory": "SportsApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+    }
+}
+    </script>
 </head>
 
 
@@ -100,25 +119,15 @@
 
                 <div class="brand">
 
-                    <div
-                        class="brand-mark"
-                        aria-hidden="true"
-                    >
-                        🏃
-                    </div>
-
                     <div class="brand-text">
 
                         <h1>
                             GetYourStrideMetrics
+                            <span class="heading-description">Running pace calculator &amp; race planner</span>
                         </h1>
 
-                        <p class="tagline">
-                            Pace. Performance. Training.
-                        </p>
-
                         <p class="subtitle">
-                            Simple running metrics that make sense.
+                            Pace in kilometres and miles. Speed in km/h and mph.
                         </p>
 
                     </div>
@@ -165,9 +174,15 @@
                     Race Planning ↓
                 </a>
 
+                <a href="#running-guide" class="quick-nav-button guide-nav">
+                    Pace Guide ↓
+                </a>
+
             </div>
 
         </nav>
+
+        <main>
 
 
         <!-- ANALYSE A RUN -->
@@ -1215,6 +1230,49 @@
         </section>
 
 
+
+        <section id="running-guide" class="running-guide" aria-labelledby="guide-title">
+            <h2 id="guide-title">Running pace guide</h2>
+            <p>Understand your pace, compare running speeds and turn a recent run into a race-day plan.</p>
+
+            <div class="guide-grid">
+                <article>
+                    <h3>How do I calculate my running pace?</h3>
+                    <p>Divide your total elapsed time by the distance covered. A 10 km run in 45 minutes gives an average pace of 4:30 per km, or roughly 7:15 per mile.</p>
+                    <a href="#analyse-run">Calculate your running pace</a>
+                </article>
+                <article>
+                    <h3>Convert running pace to speed</h3>
+                    <p>Divide 60 by your pace in decimal minutes per kilometre to find km/h. For mph, divide km/h by 1.609344. For example, a pace of 5:00/km is 12.00 km/h or 7.46 mph.</p>
+                    <p>To convert min/km to min/mile, multiply the pace in seconds by 1.609344.</p>
+                </article>
+                <article>
+                    <h3>How are race times predicted?</h3>
+                    <p>Same-pace equivalents assume you can maintain your current pace over a new distance. Predicted times use the Riegel formula, T₂ = T₁ × (D₂ / D₁)<sup>1.06</sup>, which estimates a slower pace as distance increases.</p>
+                    <p>Use a recent representative race result for an estimate. Training, terrain, conditions and endurance can change the outcome.</p>
+                </article>
+                <article>
+                    <h3>Plan your race splits</h3>
+                    <p>Enter your race distance and target finish time to calculate average pace. An even-paced race holds the same pace throughout; a slight negative split starts more conservatively and finishes faster.</p>
+                    <a href="#race-planning">Plan your race goal</a>
+                </article>
+            </div>
+
+            <h3 class="guide-faq-title">Frequently asked questions</h3>
+            <dl class="guide-faq">
+                <dt>What pace do I need for a 1:40 half marathon?</dt>
+                <dd>Approximately 4:44/km or 7:38/mile (rounded to the nearest second). Use the race planner for cumulative checkpoints that finish at your exact target time.</dd>
+                <dt>How many miles is a marathon?</dt>
+                <dd>A marathon is 42.195 km, approximately 26.22 miles. A half marathon is 21.0975 km, approximately 13.11 miles.</dd>
+                <dt>Can I use this calculator for walking?</dt>
+                <dd>Yes. Enter your walking distance and elapsed time to calculate average pace and speed. Running race predictions and training ranges are intended for running rather than walking.</dd>
+                <dt>Do I need to create an account?</dt>
+                <dd>No. The calculator is free to use. Your last inputs and theme preference are saved locally in your browser.</dd>
+            </dl>
+        </section>
+
+        </main>
+
         <footer class="footer">
 
             <div class="footer-brand">
@@ -1226,7 +1284,7 @@
             </div>
 
             <div class="version">
-                v1.0.0
+                v1.1.0
             </div>
 
         </footer>
@@ -1247,7 +1305,7 @@
 
     <!-- APPLICATION JAVASCRIPT -->
 
-    <script src="script.js?v=1.0.0-fix1"></script>
+    <script src="script.js?v=1.1.0"></script>
 
 </body>
 

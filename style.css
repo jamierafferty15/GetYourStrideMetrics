@@ -1734,3 +1734,105 @@ body.dark-mode .goal-shortcuts {
     }
 
 }
+
+/* v1.1 — supporting pace guide */
+.heading-description {
+    display: block;
+    margin-top: 6px;
+    color: var(--muted-text);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.quick-nav-button.guide-nav {
+    background-color: var(--soft-bg);
+    border-color: var(--border);
+}
+
+.running-guide {
+    margin-top: 22px;
+    max-width: 100%;
+    padding: 26px 30px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.running-guide h2 {
+    margin: 0 0 8px;
+    font-size: 24px;
+}
+
+.running-guide > p {
+    color: var(--muted-text);
+    margin: 0 0 20px;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.guide-grid article {
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--soft-bg);
+    overflow-wrap: anywhere;
+}
+
+.running-guide h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.guide-grid p {
+    margin: 0 0 10px;
+}
+
+.guide-grid p:last-child {
+    margin-bottom: 0;
+}
+
+.guide-grid a {
+    color: var(--text);
+    text-decoration-color: var(--analysis-accent);
+    text-underline-offset: 3px;
+    font-weight: bold;
+}
+
+.running-guide .guide-faq-title {
+    margin-top: 24px;
+    font-size: 20px;
+}
+
+.guide-faq {
+    margin: 0;
+}
+
+.guide-faq dt {
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.guide-faq dd {
+    margin: 6px 0 14px;
+    line-height: 1.55;
+    color: var(--muted-text);
+}
+
+.guide-faq dd:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .heading-description { font-size: 13px; }
+    .running-guide { padding: 18px; }
+    .guide-grid { grid-template-columns: minmax(0, 1fr); }
+}

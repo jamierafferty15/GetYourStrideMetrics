@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getyourstridemetrics.com/sitemap.xml

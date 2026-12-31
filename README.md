@@ -61,3 +61,21 @@ Predicted race times use the Riegel formula:
 
 ```text
 T₂ = T₁ × (D₂ / D₁)^1.06
+
+```
+
+Predictions are estimates, not guarantees of performance.
+
+## Project status
+
+**Version 1.1.0 — 31 December 2026**
+
+- Descriptive homepage heading and search description.
+- WebApplication structured data.
+- Running pace guide and frequently asked questions.
+- Canonical homepage sitemap and robots.txt.
+- Existing calculators, colour themes, local storage, sharing and analytics retained.
+
+## Deployment
+
+Hosted on GitHub Pages with a Cloudflare-managed custom domain. After testing locally, commit and push the changed files. Submit `sitemap.xml` in Google Search Console and request indexing for the homepage. Search results may take time to reflect changes.
